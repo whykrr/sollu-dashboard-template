@@ -386,7 +386,7 @@
     .modal {
         @apply fixed inset-0 bg-gray-900/50 flex items-start p-14 justify-center z-50 transition-opacity duration-300 ease-out;
     }
-    .modal.hide {
+    .modal {
         @apply invisible opacity-0;
     }
     .modal.show {
@@ -395,7 +395,7 @@
     .modal .modal-container {
         @apply bg-white rounded-lg shadow-lg w-96 transition-all duration-300 ease-out transform;
     }
-    .modal.hide .modal-container {
+    .modal .modal-container {
         @apply -translate-y-12 opacity-0;
     }
     .modal.show .modal-container {

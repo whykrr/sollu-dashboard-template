@@ -8,7 +8,6 @@
             <Modal
                 :class="{
                     show: activeModal == 'basicModal',
-                    hide: !activeModal != 'basicModal',
                 }"
                 title="Modal Title"
                 @close="closeModal"
